@@ -7,18 +7,18 @@ class Ossuary < Formula
   depends_on "poppler"
 
   on_macos do
-    url "https://github.com/sniner/ossuary/releases/download/v0.28.0/ossuary-v0.28.0-macos-universal.tar.gz"
-    sha256 "298246fd8cb886a7b87f6e43b31416ad81c5a855696534f3d9937d8453106428"
+    url "https://github.com/sniner/ossuary/releases/download/v0.28.1/ossuary-v0.28.1-macos-universal.tar.gz"
+    sha256 "a401577f718a329b86de961cc8fddbfa5b66d8322fc46bd280358b8db6de0c6e"
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/sniner/ossuary/releases/download/v0.28.0/ossuary-v0.28.0-x86_64-linux-musl.tar.gz"
-      sha256 "d27149be03af2eb14e06211e1c7f772ed416cc551cb91610172b99b259a11f14"
+      url "https://github.com/sniner/ossuary/releases/download/v0.28.1/ossuary-v0.28.1-x86_64-linux-musl.tar.gz"
+      sha256 "13ad8203ef0048fc32e6f02736ea0e6e50e93032b51ac94a70101e69809cf21a"
     end
     on_arm do
-      url "https://github.com/sniner/ossuary/releases/download/v0.28.0/ossuary-v0.28.0-aarch64-linux-musl.tar.gz"
-      sha256 "9103bfdc52276487f918fee6477e498520b19279e96b97f46c661a95a7f2347b"
+      url "https://github.com/sniner/ossuary/releases/download/v0.28.1/ossuary-v0.28.1-aarch64-linux-musl.tar.gz"
+      sha256 "6fbd8d3d49b01e90fb4292b86f66bde9b04caaa27b9222db652236af029e20c5"
     end
   end
 
