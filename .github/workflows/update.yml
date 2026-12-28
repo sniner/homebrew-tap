@@ -6,6 +6,9 @@ name: Update formulae
 #
 # A formula that cannot be updated does not hold back the others: they
 # are checked and committed, and the run fails at the end.
+#
+# Nothing is committed unless the check passed on every system. The next
+# run then finds the same releases and tries again.
 
 on:
   schedule:
@@ -70,7 +73,10 @@ jobs:
   commit:
     name: Commit and push
     needs: [update, check]
-    if: always() && needs.update.result == 'success' && needs.check.result != 'failure' && needs.check.result != 'cancelled'
+    # Name the accepted results, not the rejected ones: a check that never got
+    # a runner ends as 'abandoned', which is neither 'failure' nor 'cancelled'.
+    # 'skipped' means there was nothing to update.
+    if: always() && needs.update.result == 'success' && (needs.check.result == 'success' || needs.check.result == 'skipped')
     runs-on: ubuntu-latest
     permissions:
       contents: write
