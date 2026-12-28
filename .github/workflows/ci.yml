@@ -1,9 +1,15 @@
 name: CI
 
+# Other changes cannot break a formula, and each run needs a macOS runner,
+# which GitHub cannot always provide. Start the workflow by hand to test a
+# change to this file.
+
 on:
   push:
     branches: [main]
+    paths: ['Formula/**', 'scripts/**']
   pull_request:
+    paths: ['Formula/**', 'scripts/**']
   workflow_dispatch:
 
 jobs:
