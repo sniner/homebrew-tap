@@ -22,6 +22,7 @@ $ brew install ossuary
 | `exorcise` | `exorcise` | macOS | [sniner/exorcise](https://github.com/sniner/exorcise) |
 | `fifi` | `fifi` | macOS | [sniner/fifi](https://github.com/sniner/fifi) |
 | `ossuary` | `ossuary`, `ossuary-mount`, `ossuary-mailvault`, `ossuary-fix`, `ossuary-sync` and the four extractors | macOS, Linux | [sniner/ossuary](https://github.com/sniner/ossuary) |
+| `uff` | `uff` | macOS | [sniner/uff](https://github.com/sniner/uff) |
 | `uwhat` | `uwhat` | macOS on Apple Silicon | [sniner/uwhat](https://github.com/sniner/uwhat) |
 | `viddeck` | `viddeck` | macOS | [sniner/viddeck](https://github.com/sniner/viddeck) |
 
